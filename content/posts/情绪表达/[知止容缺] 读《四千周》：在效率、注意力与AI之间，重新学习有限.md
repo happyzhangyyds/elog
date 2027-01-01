@@ -4,14 +4,14 @@ icon: ""
 date: "2027-01-01"
 type: Post
 category: 走近生活
-slug: four-thousand-weeks-time-attention
+slug: 270101-2
 tags:
   - 情绪表达
 summary: 从《四千周》出发，重看效率陷阱、注意力与AI协作：不是完成一切，而是在有限生命里守住判断。
 title: "[知止容缺] 读《四千周》：在效率、注意力与AI之间，重新学习有限"
 status: Published
-urlname: 4486ddcd-5429-81f2-b2cc-c299b9703e70
-updated: "2027-01-01 14:14:00"
+urlname: 4486ddcd-5429-81dc-a279-de5f23a77921
+updated: "2027-01-01 14:21:00"
 ---
 
 ![夜晚书桌上的台灯、笔记本、茶杯与空白台历，窗外是安静的城市灯火](https://bu.dusays.com/2027/01/01/6b37b4ae6151d.jpg)
